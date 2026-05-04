@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Caveat&family=Poppins:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-green: #FFFFFF; /* Changed to White */
+  --color-dark-green: #E5E7EB;    /* Changed to Light Gray */
+  --color-accent-glow: #FFFFFF;
+  --color-muted-gray: #9CA3AF;
+  --color-dark-gray: #0A0A0A;
+  --color-card-border: #1F2937;
+
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@utility text-gradient-green {
+  background: linear-gradient(to right, #FFFFFF, #9CA3AF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility glow-green {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+@utility glow-green-strong {
+  filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.2));
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased selection:bg-white/10;
+  }
+}
